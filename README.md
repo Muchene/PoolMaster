@@ -52,17 +52,6 @@ make -j$(nproc)
 # cmake --build . --config Release
 ```
 
-### Option 2: Simple Makefile Build
-```bash
-# Direct compilation
-make
-
-# Or for debug version
-make debug
-
-# Clean build files
-make clean
-```
 
 ### Option 3: Manual Compilation
 ```bash
