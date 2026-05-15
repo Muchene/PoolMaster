@@ -1,6 +1,7 @@
 # Build directories
 build/
 bin/
+output/
 obj/
 *.o
 *.obj
